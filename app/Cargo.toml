@@ -16,9 +16,9 @@ iced = { version = "=0.14.0", default-features = false, features = ["advanced", 
 iced_runtime = "=0.14.0"
 fontdb = "=0.24.0"
 image = { version = "=0.25.10", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
-rfd = "=0.17.2"
+rfd = "=0.18.0"
 storage.workspace = true
 serde = { version = "=1.0.229", features = ["derive"] }
 serde_json = "=1.0.154"
 thiserror.workspace = true
-tokio = { version = "=1.53.3", features = ["rt", "sync", "time"] }
+tokio = { version = "=1.54.1", features = ["rt", "sync", "time"] }
